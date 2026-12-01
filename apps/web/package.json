@@ -17,7 +17,7 @@
     "icones": "tsx scripts/gerar-icones.ts"
   },
   "dependencies": {
-    "@electric-sql/pglite": "^0.5.17",
+    "@electric-sql/pglite": "^0.6.1",
     "@juntos/core": "*",
     "@neondatabase/serverless": "^1.2.1",
     "better-auth": "^1.7.26",
